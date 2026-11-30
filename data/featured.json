@@ -1459,6 +1459,13 @@
         "2026-11-28"
       ],
       "first_seen": "2026-11-28"
+    },
+    "com.combo.cubesmash": {
+      "name": "Cube Smash - Puzzle Game",
+      "dates": [
+        "2026-11-30"
+      ],
+      "first_seen": "2026-11-30"
     }
   },
   "cooldown_days": 30
