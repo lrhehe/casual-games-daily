@@ -253,7 +253,8 @@
       "dates": [
         "2026-07-13",
         "2026-08-18",
-        "2026-11-01"
+        "2026-11-01",
+        "2026-12-05"
       ],
       "first_seen": "2026-07-13"
     },
@@ -1479,6 +1480,20 @@
         "2026-12-02"
       ],
       "first_seen": "2026-12-02"
+    },
+    "com.find.finger.house": {
+      "name": "Tidy House: Clean Room Sort",
+      "dates": [
+        "2026-12-05"
+      ],
+      "first_seen": "2026-12-05"
+    },
+    "gp:io.randomco.travel": {
+      "name": "Travel Town - Merge Adventure",
+      "dates": [
+        "2026-12-05"
+      ],
+      "first_seen": "2026-12-05"
     }
   },
   "cooldown_days": 30
