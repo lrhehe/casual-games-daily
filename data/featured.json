@@ -291,7 +291,8 @@
         "2026-08-12",
         "2026-09-11",
         "2026-10-11",
-        "2026-11-10"
+        "2026-11-10",
+        "2026-12-10"
       ],
       "first_seen": "2026-07-13"
     },
@@ -1530,6 +1531,20 @@
         "2026-12-09"
       ],
       "first_seen": "2026-12-09"
+    },
+    "gp:com.abi.foodpop": {
+      "name": "Foodie Pop!",
+      "dates": [
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10"
+    },
+    "gp:com.firstfungames.harborarcade": {
+      "name": "Harbor Arcade",
+      "dates": [
+        "2026-12-10"
+      ],
+      "first_seen": "2026-12-10"
     }
   },
   "cooldown_days": 30
