@@ -166,7 +166,8 @@
         "2026-08-12",
         "2026-09-11",
         "2026-10-11",
-        "2026-11-10"
+        "2026-11-10",
+        "2026-12-13"
       ],
       "first_seen": "2026-07-10"
     },
@@ -1569,6 +1570,20 @@
         "2026-12-12"
       ],
       "first_seen": "2026-12-12"
+    },
+    "co.aviagames.mtp.mahjong": {
+      "name": "Mahjong Clash: Win Real Cash",
+      "dates": [
+        "2026-12-13"
+      ],
+      "first_seen": "2026-12-13"
+    },
+    "gp:com.newplastics.millionenbloecke": {
+      "name": "99 Million Blocks: Ball Game",
+      "dates": [
+        "2026-12-13"
+      ],
+      "first_seen": "2026-12-13"
     }
   },
   "cooldown_days": 30
