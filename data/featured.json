@@ -178,7 +178,8 @@
         "2026-08-12",
         "2026-09-12",
         "2026-10-13",
-        "2026-11-14"
+        "2026-11-14",
+        "2026-12-14"
       ],
       "first_seen": "2026-07-10"
     },
@@ -1584,6 +1585,20 @@
         "2026-12-13"
       ],
       "first_seen": "2026-12-13"
+    },
+    "com.stoneaxe.slapandrun": {
+      "name": "Slap And Run",
+      "dates": [
+        "2026-12-14"
+      ],
+      "first_seen": "2026-12-14"
+    },
+    "gp:linkdesks.block.puzzle.classic.puzzlegames": {
+      "name": "Block Puzzle",
+      "dates": [
+        "2026-12-14"
+      ],
+      "first_seen": "2026-12-14"
     }
   },
   "cooldown_days": 30
