@@ -1600,6 +1600,13 @@
         "2026-12-14"
       ],
       "first_seen": "2026-12-14"
+    },
+    "com.games.mergebubbles": {
+      "name": "マージバブル (Merge Bubbles)：ワードゲーム",
+      "dates": [
+        "2026-12-16"
+      ],
+      "first_seen": "2026-12-16"
     }
   },
   "cooldown_days": 30
