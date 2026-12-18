@@ -1423,7 +1423,8 @@
     "com.oakever.sortparade": {
       "name": "Sort Streak: Color Puzzle",
       "dates": [
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-18"
       ],
       "first_seen": "2026-11-18"
     },
@@ -1608,6 +1609,13 @@
         "2026-12-16"
       ],
       "first_seen": "2026-12-16"
+    },
+    "gp:com.easybrain.sudoku.android": {
+      "name": "Sudoku.com - Sudoku Puzzle",
+      "dates": [
+        "2026-12-18"
+      ],
+      "first_seen": "2026-12-18"
     }
   },
   "cooldown_days": 30
