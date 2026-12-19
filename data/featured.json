@@ -1224,7 +1224,8 @@
       "name": "Chess.com - Play and Learn",
       "dates": [
         "2026-10-20",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-19"
       ],
       "first_seen": "2026-10-20"
     },
@@ -1616,6 +1617,13 @@
         "2026-12-18"
       ],
       "first_seen": "2026-12-18"
+    },
+    "gp:find.tidy.house.sort.puzzle.game": {
+      "name": "Tidy House: Room Sort Puzzle",
+      "dates": [
+        "2026-12-19"
+      ],
+      "first_seen": "2026-12-19"
     }
   },
   "cooldown_days": 30
