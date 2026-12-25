@@ -1640,6 +1640,13 @@
         "2026-12-23"
       ],
       "first_seen": "2026-12-23"
+    },
+    "com.xia.basedemolish": {
+      "name": "Base Demolish",
+      "dates": [
+        "2026-12-25"
+      ],
+      "first_seen": "2026-12-25"
     }
   },
   "cooldown_days": 30
