@@ -1671,6 +1671,13 @@
         "2026-12-31"
       ],
       "first_seen": "2026-12-31"
+    },
+    "at.vucak.impostor": {
+      "name": "Imposter Game - Party Edition",
+      "dates": [
+        "2027-01-01"
+      ],
+      "first_seen": "2027-01-01"
     }
   },
   "cooldown_days": 30
